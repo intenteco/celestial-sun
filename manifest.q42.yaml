@@ -41,3 +41,13 @@ multiscale_strata:
   L4_CellularBiological: "par_uv_irradiance_driver_for_planetary_biosphere"
   L5_EcologicalGeomorphic: "heliospheric_current_sheet_space_weather"
   L6_QuantumPhysics: "proton_proton_fusion_radiative_transfer_zeeman"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:3ec42568b2e49aa4af95a749c2df99c0c3cef203d9923adaff54106c02a92611"
+  pre_upgrade_sha256: "3ec42568b2e49aa4af95a749c2df99c0c3cef203d9923adaff54106c02a92611"
